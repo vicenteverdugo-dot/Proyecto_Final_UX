@@ -1,0 +1,71 @@
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    height:100%;
+    margin:2px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Regla específica para el título principal */
+h1 {
+    color: #00ffcc;
+    text-align:center;
+    margin-left:45%;
+}
+
+h3 {
+    padding:5px;
+    font-size:3;
+}
+
+p{
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%; height: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    padding:20px;
+}
+
+input {
+    padding: 20px;
+}
+
+.Solucion, .Problema{
+    border-radius: 12px;
+    padding: 24px;
+}
+
+button {
+    padding: 20px;
+}
+
+header {
+    padding:20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    margin-top:20px;
+    margin-bottom:20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+footer {
+    margin-top: auto;
+    padding:1px;
+}
